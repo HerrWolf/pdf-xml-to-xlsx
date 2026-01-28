@@ -1,0 +1,14 @@
+[project]
+name = "app"
+version = "0.1.0"
+description = "CFDI Converter App"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "streamlit>=1.32.0",
+    "watchdog>=4.0.0",
+    "lxml>=5.1.0",
+    "openpyxl>=3.1.2",
+    "pandas>=2.2.0",
+    "pdfplumber>=0.11.0",
+]
